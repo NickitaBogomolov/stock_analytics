@@ -1,6 +1,9 @@
-#include <gtest/gtest.h>
 
+ #include <gtest/gtest.h>
+
+#include <algorithm>
 #include <cmath>
+#include <cstdio>
 
 #include "market/CsvLoader.hpp"
 #include "market/Quant.hpp"
